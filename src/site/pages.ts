@@ -113,7 +113,7 @@ const DEFS = [
     path: '/zenmode',
     label: 'ZenMode',
     title: 'ZenMode OS',
-    lead: 'What I build on my own time with my co-founder, Kamalraaj: a launcher that makes your phone calmer, with friends keeping each other on track.',
+    lead: 'What I build on my own time with Kamalraaj: a launcher that makes your phone calmer, with friends keeping each other on track.',
     shell: [
       {
         name: 'zenmode',

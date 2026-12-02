@@ -220,7 +220,7 @@ const Home: React.FC = () => {
               image="/zenmode-hero.webp"
               alt="ZenMode OS on a phone, with the tagline “Quiet the noise. Together.” and an invitation to create a ZenCircle with friends."
               aspect="aspect-[1094/647]"
-              meta="Co-founder · open source"
+              meta="Side project · open source"
               title="ZenMode OS"
               body={ZENMODE.teaser}
             />

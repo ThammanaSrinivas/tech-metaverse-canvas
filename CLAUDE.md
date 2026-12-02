@@ -5,7 +5,7 @@ This repo is **public**: never write private details here or in the site (person
 
 ## Project Overview
 
-The personal brand site of **Thammana Srinivas** (Software Engineer 2 at PayPal, founder of ZenMode OS),
+The personal brand site of **Thammana Srinivas** (Software Engineer 2 at PayPal, building ZenMode OS on the side; never "founder" or "co-founder" on the site or banners, the owner's call, Dec 2026),
 built to read as a senior engineer and tech lead to Google-level companies. Live at
 https://thammanasrinivas.com (also https://srinivas-t.web.app). React 18 + TypeScript + Vite 5 +
 Tailwind + framer-motion, Firebase Hosting (project `srinivas-portfolio-1481f`, site `srinivas-t`).

@@ -48,3 +48,4 @@ firebase-export-*/
 # Firebase local state and cache
 .firebase/
 .firebase/hosting.*.cache
+dist-cards

@@ -48,7 +48,7 @@ export const articleMeta = (a: Article): Meta => ({ ...meta(`/writing/${a.slug}`
 export const notFoundMeta = (path: string): Meta => ({ ...meta(path, 'Not found', PROFILE.intro), noindex: true });
 
 /** What the social card shows, for people who can't see it (public/og-image.png: name, line, roles). */
-const SITE_CARD_ALT = `${PROFILE.name}. ${PROFILE.line} Software engineer at PayPal, co-founder of ZenMode OS.`;
+const SITE_CARD_ALT = `${PROFILE.name}. ${PROFILE.line} Software engineer at PayPal, building ZenMode OS.`;
 const imageAlt = (m: Meta) => (m.image.endsWith(SITE_CARD) ? SITE_CARD_ALT : m.title);
 
 /** The browser chrome's colour on phones: the palette's dark, as the runtime sets it. */
