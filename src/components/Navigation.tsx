@@ -248,11 +248,11 @@ const Navigation: React.FC = () => {
             {/* named by what it shows ("Search"), so voice control's "click Search" finds it */}
             <button
               onClick={openPalette}
-              className="hidden items-center gap-2 rounded-full border bg-card px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground active:scale-[.98] sm:flex"
+              className="hidden items-center gap-2 rounded-full border bg-card px-3 py-1.5 text-sm text-muted-foreground transition hover:text-foreground active:scale-[.98] sm:flex"
             >
               <Search aria-hidden className="h-3.5 w-3.5" />
               <span>Search</span>
-              <kbd className="font-mono text-[11px] tracking-wider">{keys}</kbd>
+              <kbd className="font-mono text-label tracking-wider">{keys}</kbd>
             </button>
             <SoundToggle className="lg:h-9 lg:w-9" />
             <button
