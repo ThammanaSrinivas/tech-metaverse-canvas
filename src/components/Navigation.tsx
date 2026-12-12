@@ -252,7 +252,7 @@ const Navigation: React.FC = () => {
             >
               <Search aria-hidden className="h-3.5 w-3.5" />
               <span>Search</span>
-              <kbd className="font-mono text-[10px] tracking-wider">{keys}</kbd>
+              <kbd className="font-mono text-[11px] tracking-wider">{keys}</kbd>
             </button>
             <SoundToggle className="lg:h-9 lg:w-9" />
             <button

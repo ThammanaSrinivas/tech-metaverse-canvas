@@ -85,7 +85,7 @@ const DuelResults: React.FC<DuelResultsProps> = ({
           <button
             onClick={handleSubmit}
             disabled={!alias.trim()}
-            className="px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 disabled:opacity-40 transition-all"
+            className="px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 disabled:opacity-40 transition"
           >
             Save
           </button>
@@ -97,7 +97,7 @@ const DuelResults: React.FC<DuelResultsProps> = ({
       <div className="flex items-center gap-3 pt-2">
         <button
           onClick={onPlayAgain}
-          className="flex items-center gap-2 px-4 py-2 rounded-lg border border-primary/20 text-foreground hover:bg-primary/10 transition-all text-sm"
+          className="flex items-center gap-2 px-4 py-2 rounded-lg border border-primary/20 text-foreground hover:bg-primary/10 transition-colors text-sm"
         >
           <RotateCcw className="w-4 h-4" /> Play Again
         </button>

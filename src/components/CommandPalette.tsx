@@ -76,7 +76,7 @@ const CommandPalette: React.FC<CommandPaletteProps> = ({ open: controlledOpen, o
           <CommandItem onSelect={() => run(() => setTimeout(() => setTimeout(() => emitZen('shell'))))}>
             <Terminal className="mr-2 h-4 w-4 text-primary" />
             <span>Open zen shell</span>
-            <kbd className="ml-auto font-mono text-[10px] text-muted-foreground">`</kbd>
+            <kbd className="ml-auto font-mono text-[11px] text-muted-foreground">`</kbd>
           </CommandItem>
         </CommandGroup>
 

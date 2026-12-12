@@ -300,7 +300,7 @@ const CodingDuel: React.FC<CodingDuelProps> = ({ isOpen, onClose }) => {
                     <div className="flex justify-end px-4 py-3 border-t border-primary/10">
                       <button
                         onClick={handleSubmit}
-                        className="px-5 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-all"
+                        className="px-5 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-colors"
                       >
                         Run & Submit
                       </button>

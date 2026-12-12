@@ -118,7 +118,7 @@
 .zm-cur.down svg { opacity: .55; }
 .zm-cur-lab {
   position: absolute; left: 28px; top: -7px;
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em;
   text-transform: uppercase; white-space: nowrap; opacity: 0; transition: opacity 240ms ease;
 }
 .zm-cur.say .zm-cur-lab { opacity: .72; }

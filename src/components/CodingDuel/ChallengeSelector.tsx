@@ -23,7 +23,7 @@ const ChallengeSelector: React.FC<ChallengeSelectorProps> = ({ onSelect }) => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: i * 0.08 }}
           onClick={() => onSelect(challenge)}
-          className="text-left p-5 rounded-xl border border-primary/20 bg-background/50 hover:border-primary/40 hover:bg-primary/5 transition-all duration-300 group"
+          className="text-left p-5 rounded-xl border border-primary/20 bg-background/50 hover:border-primary/40 hover:bg-primary/5 transition-colors duration-300 group"
         >
           <div className="flex items-center justify-between mb-2">
             <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors">

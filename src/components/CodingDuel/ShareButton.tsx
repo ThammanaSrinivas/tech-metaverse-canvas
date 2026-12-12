@@ -88,7 +88,7 @@ const ShareButton: React.FC<ShareButtonProps> = ({ challengeTitle, score, timeMs
     <button
       onClick={handleShare}
       disabled={status === 'capturing'}
-      className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/10 border border-primary/20 text-primary hover:bg-primary/20 transition-all text-sm disabled:opacity-60"
+      className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/10 border border-primary/20 text-primary hover:bg-primary/20 transition text-sm disabled:opacity-60"
     >
       {status === 'capturing' ? (
         <>
